@@ -8,13 +8,13 @@
 
 <br>
 
-[![NestJS](https://img.shields.io/badge/NestJS-11-E0234E?style=for-the-badge\&logo=nestjs\&logoColor=white)](https://nestjs.com/)
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge\&logo=next.js\&logoColor=white)](https://nextjs.org/)
-[![React Native](https://img.shields.io/badge/React_Native-0.81-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)](https://reactnative.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)](https://www.typescriptlang.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-PostGIS-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)](https://www.postgresql.org/)
-[![Socket.IO](https://img.shields.io/badge/Socket.IO-4-010101?style=for-the-badge\&logo=socket.io\&logoColor=white)](https://socket.io/)
-[![Expo](https://img.shields.io/badge/Expo-54-000020?style=for-the-badge\&logo=expo\&logoColor=white)](https://expo.dev/)
+[![NestJS](https://img.shields.io/badge/NestJS-11-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com/)
+[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![React Native](https://img.shields.io/badge/React_Native-0.81-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactnative.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Socket.IO](https://img.shields.io/badge/Socket.IO-4-010101?style=for-the-badge&logo=socket.io&logoColor=white)](https://socket.io/)
+[![Expo](https://img.shields.io/badge/Expo-54-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
 
 <br>
 
@@ -513,25 +513,9 @@ Cette communication permet de mettre à jour la position du bus sans avoir à ef
 
 # 📸 Aperçu de l'application
 
-> Ajouter les captures réelles dans `docs/screenshots/`.
+Le projet comprend un tableau de bord d'administration (gestion des trajets et suivi sur carte), ainsi qu'une application mobile pour la connexion, le suivi en temps réel et la gestion du profil.
 
-### Dashboard Administration
-
-![Dashboard](docs/screenshots/admin-dashboard.png)
-
-### Gestion des trajets
-
-![Routes](docs/screenshots/admin-routes.png)
-
-### Carte et suivi
-
-![Tracking](docs/screenshots/admin-map.png)
-
-### Application mobile
-
-| Connexion                                   | Suivi temps réel                                  | Profil                                          |
-| ------------------------------------------- | ------------------------------------------------- | ----------------------------------------------- |
-| ![Login](docs/screenshots/mobile-login.png) | ![Tracking](docs/screenshots/mobile-tracking.png) | ![Profile](docs/screenshots/mobile-profile.png) |
+Les captures réelles du projet restent à ajouter dans `docs/screenshots/`.
 
 ---
 
@@ -554,9 +538,9 @@ Avant de lancer le projet, installer :
 ## 1. Cloner le projet
 
 ```bash
-git clone https://github.com/BSK-202/schooltracker.git
+git clone https://github.com/BSK-202/schooltracker_BSK.git
 
-cd schooltracker
+cd schooltracker_BSK
 ```
 
 ---
@@ -924,11 +908,11 @@ Tous droits réservés © 2026 **BSK-202**.
 
 ### BSK-202
 
-[![GitHub](https://img.shields.io/badge/GitHub-BSK--202-181717?style=for-the-badge\&logo=github)](https://github.com/BSK-202)
+[![GitHub](https://img.shields.io/badge/GitHub-BSK--202-181717?style=for-the-badge&logo=github)](https://github.com/BSK-202)
 
 ### fadmajadda
 
-[![GitHub](https://img.shields.io/badge/GitHub-fadmajadda-181717?style=for-the-badge\&logo=github)](https://github.com/fadmajadda)
+[![GitHub](https://img.shields.io/badge/GitHub-fadmajadda-181717?style=for-the-badge&logo=github)](https://github.com/fadmajadda)
 
 
 </div>
@@ -950,9 +934,9 @@ Développement Full-Stack · Backend · Applications mobiles · Systèmes distri
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-BSK--202-181717?style=for-the-badge\&logo=github)](https://github.com/BSK-202)
+[![GitHub](https://img.shields.io/badge/GitHub-BSK--202-181717?style=for-the-badge&logo=github)](https://github.com/BSK-202)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ikrame_BASKANE-0A66C2?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/ikrame-baskane-781629279/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ikrame_BASKANE-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ikrame-baskane-781629279/)
 
 </div>
 
