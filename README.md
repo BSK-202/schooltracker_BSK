@@ -25,6 +25,18 @@ le suivi des bus en temps réel et la communication avec les parents.**
 
 ---
 
+## Le projet en bref
+
+| Interface | Utilisateurs | Technologies |
+| :--- | :--- | :--- |
+| Dashboard Web | Administration | Next.js, React, Leaflet |
+| Application mobile | Parents, chauffeurs | React Native, Expo |
+| API et suivi en temps réel | Les deux interfaces | NestJS, PostgreSQL/PostGIS, Socket.IO |
+
+**Accès rapide :** [Fonctionnalités](#-fonctionnalités-principales) · [Architecture](#-architecture) · [Installation](#-installation) · [WebSocket](#-communication-websocket) · [Tests](#-tests)
+
+---
+
 # 📌 Présentation
 
 **SchoolTracker** est une plateforme full-stack conçue pour digitaliser la gestion du transport scolaire.
@@ -273,50 +285,35 @@ SchoolTracker suit une architecture séparant clairement les responsabilités :
 # 📁 Structure du projet
 
 ```text
-schooltracker/
-│
+schooltracker_BSK/
 ├── back-end/
-│   │
-│   └── src/
-│       ├── auth/
-│       │   ├── guards/
-│       │   ├── strategies/
-│       │   └── dto/
-│       │
-│       ├── admin/
-│       │   ├── schools/
-│       │   ├── buses/
-│       │   ├── drivers/
-│       │   ├── parents/
-│       │   ├── students/
-│       │   ├── stops/
-│       │   └── trajets/
-│       │
-│       ├── tracking/
-│       │
-│       ├── simulation/
-│       │
-│       └── notifications/
-│
+│   ├── src/
+│   │   ├── admin/
+│   │   ├── auth/
+│   │   ├── user/
+│   │   ├── tracking/
+│   │   ├── simulation/
+│   │   └── notifications/
+│   ├── test/
+│   └── package.json
 ├── admin_interface/
-│   │
 │   ├── app/
 │   ├── components/
 │   ├── hooks/
-│   └── services/
-│
+│   ├── services/
+│   └── package.json
 ├── front-end/
-│   │
-│   └── src/
-│       ├── screens/
-│       ├── components/
-│       ├── redux/
-│       ├── hooks/
-│       └── services/
-│
-└── docs/
-    └── screenshots/
+│   ├── src/
+│   │   ├── screens/
+│   │   ├── components/
+│   │   ├── redux/
+│   │   ├── Hooks/
+│   │   └── services/
+│   └── package.json
+└── README.md
 ```
+
+Consulter le [guide backend](back-end/README.md) pour la mise en route de l'API.
 
 ---
 
